@@ -12,7 +12,7 @@
 <main>
 <header><img src="icon.png" alt=""><span>CurrencyLens</span></header>
 <h1>Privacy Policy</h1>
-<p class="updated">Effective 22 November 2026</p>
+<p class="updated">Effective 22 November 2026 · Updated for product scanning and nutrition tracking</p>
 
 <div class="card">
 <p class="summary"><strong>In short:</strong> CurrencyLens reads prices from your camera <em>on your device</em>. Camera images are never stored or uploaded. There are no accounts, ads, analytics or tracking. Your history and settings stay on your phone.</p>
@@ -27,7 +27,7 @@
 </ul>
 
 <h2>Camera</h2>
-<p>The app asks for camera permission so it can recognise prices. Camera frames are analysed in real time on your device using the operating system’s or Google’s on-device text recognition (Apple Vision on iOS, Google ML Kit on Android). Images are processed in memory and discarded immediately: they are not saved to your device, not uploaded, and not shared with anyone. The “capture” button only freezes the recognised prices on screen; it does not take or store a photo.</p>
+<p>The app asks for camera permission so it can recognise prices and product barcodes. Camera frames are analysed in real time on your device using on-device text and barcode recognition (Apple Vision on iOS, Google ML Kit on Android). Images are processed in memory and discarded immediately: they are not saved to your device, not uploaded, and not shared with anyone. The “capture” button only freezes the recognised prices on screen; it does not take or store a photo.</p>
 <p>You can withdraw camera permission at any time in your device settings. The calculator, history and settings keep working without it.</p>
 
 <h2>Information stored on your device</h2>
@@ -35,15 +35,21 @@
 <ul>
   <li><strong>Conversion history</strong> you choose to save: the amount, currencies, exchange rate, date and time, and the short piece of recognised text containing the price.</li>
   <li><strong>Settings</strong>, such as your preferred currencies, decimal precision, theme, the position of the scanning frame and the last calculator entry.</li>
+  <li><strong>Scanned products</strong>: the barcodes you scanned, when you scanned them, and the product information downloaded for them.</li>
+  <li><strong>Saved products</strong> you bookmark.</li>
+  <li><strong>Nutrition log</strong>: foods you add, with the amount, date and nutrition values, and your daily calorie goal. Meals you build in the calculator are kept in memory only.</li>
   <li><strong>Cached exchange rates</strong> and the list of currencies, so the app works offline.</li>
 </ul>
-<p>We have no access to this information. You can delete your history in the app (History → Clear all, or swipe an item), and uninstalling the app removes everything it stored. On Android, the operating system may include app data in your own device backup if you have backups enabled.</p>
+<p>We have no access to this information. You can delete conversions, scanned products and log entries in the app (swipe an item, or use Clear all), and uninstalling the app removes everything it stored. On Android, the operating system may include app data in your own device backup if you have backups enabled.</p>
 
 <h2>Exchange rates (network requests)</h2>
 <p>To get exchange rates, the app requests public reference rates and the currency list from the <a href="https://frankfurter.dev">Frankfurter</a> API (<code>api.frankfurter.dev</code>). These requests contain no personal information — only the currency they ask about. As with any internet request, the provider receives your IP address and standard technical information (for example the time of the request). See Frankfurter’s website for how it operates its service.</p>
 
+<h2>Product information (network requests)</h2>
+<p>When you scan a product barcode or search for a product, the app looks it up in <a href="https://world.openfoodfacts.org">Open Food Facts</a> (<code>world.openfoodfacts.org</code>) and its price database <a href="https://prices.openfoodfacts.org">Open Prices</a> (<code>prices.openfoodfacts.org</code>), and loads the product photo from <code>images.openfoodfacts.org</code>. Searches send the words you type to <code>search.openfoodfacts.org</code>; lookups send the product’s barcode. Neither contains anything about you; the services receive your IP address and standard technical information like any website. Results are cached on your device so the same product isn’t requested again for a week. Your nutrition log is never sent anywhere. See the <a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a>.</p>
+
 <h2>Google ML Kit (Android)</h2>
-<p>On Android, text recognition uses Google ML Kit, which runs on your device. Images and recognised text are not sent to Google. According to Google, ML Kit may send Google limited usage and diagnostic information, such as device and app information, API performance and configuration, to maintain and improve ML Kit. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>On Android, text and barcode recognition use Google ML Kit, which runs on your device. Images and recognised text are not sent to Google. According to Google, ML Kit may send Google limited usage and diagnostic information, such as device and app information, API performance and configuration, to maintain and improve ML Kit. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect personal information from anyone, including children.</p>
